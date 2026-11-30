@@ -24,9 +24,6 @@ A Streamlit web application powered by a trained **Random Forest Classifier** (w
 2. **ML Risk Screening Engine:** Predicts leukopenia risk using a serialized Random Forest model (`models/best_model.pkl`) trained with `class_weight="balanced"` to address class imbalance (95.5% normal vs. 4.5% leukopenia cases).
 3. **Clinical Insight & Lab Slip Panel:** Plots patient `WBC` against the normal $4.0 - 11.0 \times 10^3/\mu\text{L}$ clinical reference band and displays a color-coded lab slip flagging every low (`L`) or high (`H`) metric.
 
-| Input Form | Screening Result | Lab Slip Breakdown |
-| --- | --- | --- |
-| *(Add form screenshot)* | *(Add result screenshot)* | *(Add lab slip screenshot)* |
 
 ## Model Benchmark & Evaluation (`notebooks/02_model_training.ipynb`)
 We evaluated 5 classifiers on a stratified 80/20 split of 356 cleaned patient CBC records (`StandardScaler` fitted strictly on `X_train` to prevent data leakage):
