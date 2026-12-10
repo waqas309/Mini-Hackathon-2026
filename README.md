@@ -10,8 +10,9 @@
 
 > Enter a Complete Blood Count (CBC) report and get an instant low-white-cell (leukopenia) risk screen, with every out-of-range blood parameter highlighted.
 
-**Live demo:** <Streamlit Cloud link, add after deployment>  
-**Demo video (60–90 s):** <video link, add after recording>
+**Live demo:** <Streamlit Cloud link,[ add after deployment](http://localhost:8501/)>  
+**Demo video (60–90 s):** <video link, [add after recording](https://drive.google.com/file/d/1EMRcISQ544wXo2TvjGCPVivPFgejmeWW/view?usp=sharing)>
+**Linkdin post: ** <https://www.linkedin.com/feed/update/urn:li:activity:7536796225648525312/>
 
 ## Problem
 Leukopenia (a low white blood cell count below $4.0 \times 10^3/\mu\text{L}$) leaves patients vulnerable to severe infections, yet early drops in routine Complete Blood Count (CBC) reports are often overlooked before a full clinical consultation. A fast, automated screening tool can flag high-risk blood panels immediately.
